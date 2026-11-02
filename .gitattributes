@@ -1,0 +1,8 @@
+# Scripts shell devem usar LF
+mvnw text eol=lf
+
+# Scripts Windows devem usar CRLF
+mvnw.cmd text eol=crlf
+
+# Demais arquivos de texto usam LF
+* text=auto eol=lf
