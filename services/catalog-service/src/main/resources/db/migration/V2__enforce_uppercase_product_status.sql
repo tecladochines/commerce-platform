@@ -1,0 +1,8 @@
+UPDATE products
+SET STATUS = UPPER(STATUS);
+
+ALTER TABLE products
+DROP CHECK products_chk_2;
+
+ALTER TABLE products
+ADD CONSTRAINT products_chk_2 CHECK ((STATUS COLLATE utf8mb4_0900_bin IN ('ACTIVE', 'INACTIVE')));

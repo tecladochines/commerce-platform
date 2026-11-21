@@ -85,6 +85,12 @@
                 <version>1.86</version>
             </dependency>
 
+            <!-- MySQL Connector/J: atualização de segurança -->
+            <dependency>
+                <groupId>com.mysql</groupId>
+                <artifactId>mysql-connector-j</artifactId>
+                <version>26.10.0</version>
+            </dependency>
         </dependencies>
     </dependencyManagement>
 
